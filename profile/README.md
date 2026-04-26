@@ -1,13 +1,16 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/intentweave/intentweave.org/main/logo-github-org-dark.png" alt="IntentWeave" width="128" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/intentweave/intentweave.org/main/logo-github-org-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/intentweave/intentweave.org/main/logo-github-org.svg">
+    <img alt="IntentWeave" src="https://raw.githubusercontent.com/intentweave/intentweave.org/main/logo-github-org.svg" width="128">
+  </picture>
 </p>
 
 <h3 align="center">IntentWeave</h3>
 
 <p align="center">
-  <strong>Semantic knowledge extraction for code and docs</strong><br/>
-  CARI: a $0 local index from your code, docs, and git history.<br/>
-  No LLM, no servers. Build in seconds, query in milliseconds.
+  <strong>From code graph to intent graph</strong><br/>
+  Build a $0 index of your codebase, enrich it with semantic understanding, and weave code intent with implementation reality.
 </p>
 
 <p align="center">
